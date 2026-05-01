@@ -1,0 +1,12 @@
+{
+  "name": "cas-provider-mocks",
+  "version": "1.0.0",
+  "description": "Mock server for CAS VIN provider APIs",
+  "scripts": {
+    "start": "bash start.sh"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "express": "^4.18.0"
+  }
+}
